@@ -1,1 +1,1 @@
-Configuration
+[Example web.config](https://raw.githubusercontent.com/sciserver/SkyServer/f7e130f6f7722c9db827350aa050a82f4a7c49bb/Web.config.example)
